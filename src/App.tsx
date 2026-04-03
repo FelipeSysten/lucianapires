@@ -19,10 +19,10 @@ const WHATSAPP_LINK = "https://wa.me/5573998328648?text=Olá+Luciana,+vim+pela+l
 const INSTAGRAM_LINK = "https://www.instagram.com/lucianapirescoach/";
 
 const ASSETS = {
-  logo: "https://s10.aconvert.com/convert/p3r68-cdx67/adzpy-wlq7m.png",
-  hero: "https://s10.aconvert.com/convert/p3r68-cdx67/aigxg-g31w7.png",
-  pink: "https://s11.aconvert.com/convert/p3r68-cdx67/tlsdh-xcnt0.jpg",
-  black: "https://s10.aconvert.com/convert/p3r68-cdx67/a561z-yh6kt.png"
+  logo: "assets/logo poder.png",
+  hero: "assets/c75137f6-5225-4ebf-a402-6cbd80d09a89-Photoroom.png",
+  pink: "assets/fcd71dea-5ce8-47d8-8744-3f7858cd448d.jpg",
+  black: "assets/a42c5cec-17e0-427a-97ee-b162a11c5a4d-Photoroom.png"
 };
 
 export default function App() {
